@@ -1,3 +1,6 @@
+#!/usr/bin/env python3
+
+
 
 girilen = int(input("Lütfen bir sayı giriniz: "))
 
