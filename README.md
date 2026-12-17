@@ -1,2 +1,2 @@
 # discovery_piscine
-42 python
+42 python bootcamp
